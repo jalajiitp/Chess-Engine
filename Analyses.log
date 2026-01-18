@@ -1,0 +1,28 @@
+Analysis of Untitled   
+jalaj - Vice [002], JALAJ, 2025.04.14 (B20)
+14-04-2025 20:45:51 Level: 2 Seconds
+Analyzing engine: Vice [002]
+
+1. e2-e4              
+    Best move (Vice [002]): Nb8-c6
+    Not found in: 00:02
+   14-04-2025 20:45:56, Time for this analysis: 00:00:02, Rated time: 00:02
+
+1. ..c7-c5            
+    Best move (Vice [002]): Nb8-c6
+    Not found in: 00:02
+   14-04-2025 20:45:59, Time for this analysis: 00:00:02, Rated time: 00:04
+
+2. e4-e5              
+    Best move (Vice [002]): Nb8-c6
+    Not found in: 00:02
+   14-04-2025 20:46:02, Time for this analysis: 00:00:02, Rated time: 00:06
+
+2. ..Nb8-c6           
+    Best move (Vice [002]): Nb8-c6
+    Identical moves! Found in: 00:02
+   14-04-2025 20:46:05, Time for this analysis: 00:00:02, Rated time: 00:08
+
+1 of 4 matching moves
+14-04-2025 20:46:06, Total time: 00:00:14
+Rated time: 00:08 = 8 Seconds
